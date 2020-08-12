@@ -6,7 +6,7 @@ There is a [handow-seed project](https://github.com/newlifewj/handow-seed) on Gi
 
 ### Getting started with clone the seed project
 
-In order to play the demo immediately, please clone and install the demos project. ([Node.js](https://nodejs.org/en/download/) is reuqired)
+Before install the seed project, make sure [Node.js](https://nodejs.org/en/download/) is installed.
 
 ```bash
 # clone handow-seed from Github
@@ -16,7 +16,4 @@ $ git clone https://github.com/newlifewj/handow-seed.git
 $ npm install
 ```
 
-> The **handow-seed** is a E2E test project implements **Handow** and **Handow-SHM**. With it installed on your local machine, you can run the demos of the documentation by **Handow CLI** or start the SHM server explore and run demos with SHM UI.
-
-
-_Go to_ [> Basic story for essential features](/documents/Basic_Story)
+The **Handow** and **Handow-SHM** packages are installed within the E2E test project. Users can explore the sample resources, view the demo reports and run the demo test plans to see how is going.
