@@ -18,4 +18,8 @@ $ npm install
 
 The **Handow** and **Handow-SHM** packages are installed within the E2E test project. Users can explore the sample resources, view the demo reports and run the demo test plans to see how is going.
 
-> A [SHM Live Demo](http://demo.shm.handow.org/reports), users can access it with limited permission.
+> A [SHM Live Demo](http://demo.shm.handow.org/reports), users can access it with limited permissions.
+
+### SHM Handbook
+
+Please refer <http://www.handow.org/documents/HandbookSHM>
