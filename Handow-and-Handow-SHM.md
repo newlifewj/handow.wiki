@@ -1,6 +1,6 @@
 **Handow** is an engine library for creating an E2E test on web applications, it is an open source software with MIT licence. Please refer the [README](https://github.com/newlifewj/handow) of this project.
 
-<p style='color:red'>This is some red text.</p>
+- ![#f03c15](https://via.placeholder.com/15/f03c15/000000?text=+)
 
 <span style="color: red">Actually most users prefer to clone the seed project</span> [handow-seed](https://github.com/newlifewj/handow-seed)
 
