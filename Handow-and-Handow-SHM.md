@@ -1,3 +1,5 @@
+**Handow** is an engine library for creating an E2E test on web applications, it is an open source software with MIT licence. Please refer the [README](https://github.com/newlifewj/handow) of this project.
+
 In order to play the demo immediately, please clone and install the demos project. ([Node.js](https://nodejs.org/en/download/) is reuqired)
 
 ```bash
