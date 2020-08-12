@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-Documentation and Lab website <http://www.handow.org/>
+Documentation and Lab website [http://www.handow.org](http://www.handow.org)
 </p>
 
 <p align="center">
