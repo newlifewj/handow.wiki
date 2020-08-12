@@ -1,7 +1,11 @@
+<p align="center">
+©2020 Handow
+</p>
 
-                  ©2020 Handow
+<p align="center">
+Documentation and Lab website <http://www.handow.org/>
+</p>
 
-                  Documentation and Lab website <http://www.handow.org/>
-
-                  Supported by Handow team <support@handow.org>
-
+<p align="center">
+Supported by Handow team <support@handow.org>
+</p>
