@@ -1,4 +1,4 @@
-**Handow** is an library engine for creating an E2E test project for web applications, it is an open source software with MIT licence. Please refer the [README](https://github.com/newlifewj/handow) of this project.
+**Handow** is a library or API engine for creating E2E test projects (e.g. an UAT) for web applications, it is an open source software with MIT licence. Please refer the [README](https://github.com/newlifewj/handow) of this project.
 
 **Handow-SHM** is the test server on **Handow** engine. Users can install **Handow-SHM**, configure it, add test suites and run it on their own web applications. Usually users run **Handow** in the server rather than with CLI. Refer the [Handow Documents](http://www.handow.org/documents/Documents_Index) for more information about the **Handow** CLI and APIs.
 
