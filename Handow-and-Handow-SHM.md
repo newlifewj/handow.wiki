@@ -1,7 +1,7 @@
 **Handow** is an engine library for creating an E2E test on web applications, it is an open source software with MIT licence. Please refer the [README](https://github.com/newlifewj/handow) of this project.
 
 ```diff
-- text in red
+- dfdg gfgf gfgfgf
 + text in green
 ! text in orange
 # text in gray
