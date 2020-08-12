@@ -1,10 +1,10 @@
 **Handow** is an library engine for creating an E2E test project for web applications, it is an open source software with MIT licence. Please refer the [README](https://github.com/newlifewj/handow) of this project.
 
-**Handow-SHM** is the test server to implement **Handow** engine. Users can install **Handow-SHM**, configure it, add test suites and run it on their own web applications. Usually users run **Handow** in the server rather than with CLI. Refer the [Handow Documents](http://www.handow.org/documents/Documents_Index) for more information about the **Handow** CLI and APIs.
+**Handow-SHM** is the test server on **Handow** engine. Users can install **Handow-SHM**, configure it, add test suites and run it on their own web applications. Usually users run **Handow** in the server rather than with CLI. Refer the [Handow Documents](http://www.handow.org/documents/Documents_Index) for more information about the **Handow** CLI and APIs.
 
-![#f03c15](https://via.placeholder.com/15/f03c15/000000?text=+) **Actually most users prefer to clone the seed project** [handow-seed](https://github.com/newlifewj/handow-seed)
+There is a [handow-seed project](https://github.com/newlifewj/handow-seed) on GitHub, which is a full featured **Handow-SHM** implementation with samples.
 
-<span style="color: red">Actually most users prefer to clone the seed project</span> [handow-seed](https://github.com/newlifewj/handow-seed)
+### Getting started with clone the seed project
 
 In order to play the demo immediately, please clone and install the demos project. ([Node.js](https://nodejs.org/en/download/) is reuqired)
 
