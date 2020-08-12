@@ -1,3 +1,3 @@
 © 2020 Handow
-
-Supported by Handow team
+Documentation and Lab website <http://www.handow.org/>
+Supported by Handow team <support@handow.org>
