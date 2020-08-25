@@ -1,1 +1,1 @@
-Welcome to the handow wiki!
++ [Handow Details](https://github.com/newlifewj/handow/wiki/Handow Details)
