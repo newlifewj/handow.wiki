@@ -1,4 +1,3 @@
-## Handow Details
 
 Testing would never be too much for any robust software. The issue is we don't afford many in our busy developing sprint. If I had to choose one and only one implementing to my project, the first thinking is an **E2E type UAT**. The reason is simple, **End-To-End** test can cover the whole application and the **User Acceptance Test (UAT)** is usually the customer's requirement.
 
