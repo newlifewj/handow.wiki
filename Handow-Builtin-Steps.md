@@ -6,9 +6,29 @@ All the built-in steps are defined in **_/steps/acts.step.js_** and **_/steps/fa
 
 All **Given** and **When** statements can invoke these actions.
 
-+ __When I go to url__ - Open or navigate browser to a view specified by URL address
-+ _When I click selector/xpath_ - Click any element in current view, the element is specified by selector or xpath
-+ _When I wait selector/xpath is displayed_ - 
-+ _When I wait seconds_ - Just wait specified seconds to keep sync with the browser
++ **When I go to url** - Open or navigate browser to a view specified by URL address.
++ **When I reload page** - Reload current page
++ **When I navigate browser to move forward** - Browser forward
++ **When I navigate browser to move backward** - Browser backward
++ **When I click selector/xpath** - Click any element in current view, the element is specified by selector or xpath.
++ **When I focus on selector/xpath** - Focus on an input or put mouse on an element, the element is specified by selector.
++ **When I move mouse hover on selector/xpath** - Move mouse hover on the specified element.
++ **When I enter value to selector** - Type into inputs specified by selector
++ **When I select options of selector** - Dedicated to choose option for a "select" element. The "select" is specified by selector and the options are comma separated.
++ **When I press keyboard key** - Press a key in keyboard with key-code (Refer the [Keyboard Layout](https://github.com/puppeteer/puppeteer/blob/main/src/common/USKeyboardLayout.ts))
++ **When I press keyboard shortcut keys** - Press conbined shortcuts (Refer step source for details)
++ **** -
++ **** -
++ **** -
++ **** -
++ **** -
++ **** -
++ **** -
++ **** -
++ **** -
++ **** -
++ **When I wait selector/xpath is displayed** - Wait an element visible on the view, the element is specified by selector or xpath.
++ **When I wait selector/xpath is disappeared** - Wait an element invisible on the view, the element is specified by selector or xpath.
++ **When I wait seconds** - Just wait specified seconds for sync with the browser.
 
 ### Fact Steps
