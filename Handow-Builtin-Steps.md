@@ -6,7 +6,7 @@ All the built-in steps are defined in **_/steps/acts.step.js_** and **_/steps/fa
 
 All **Given** and **When** statements can invoke these actions.
 
-+ _When I go to url_ - Open or navigate browser to a view specified by URL address
++ __When I go to url__ - Open or navigate browser to a view specified by URL address
 + _When I click selector/xpath_ - Click any element in current view, the element is specified by selector or xpath
 + _When I wait selector/xpath is displayed_ - 
 + _When I wait seconds_ - Just wait specified seconds to keep sync with the browser
