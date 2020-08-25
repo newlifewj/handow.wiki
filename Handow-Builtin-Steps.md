@@ -5,6 +5,6 @@ All the built-in steps are defined in **_/steps/acts.step.js_** and **_/steps/fa
 
 ### Act Steps
 
-+ _**When("I go to url {url}", async func)**_
++ _When("I go to url {url}", async func)_
 
 ### Fact Steps
