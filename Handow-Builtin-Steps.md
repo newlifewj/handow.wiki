@@ -33,3 +33,26 @@ All **Given** and **When** statements can invoke these actions.
 ### Fact Steps
 
 The **Then** statements can invoke these verifications
+
++ **Then I can see selector/xpath is displayed** - Verify an element is displayed or not.
++ **Then I don not see selector/xpath is displayed**
++ **Then I can see selector/xpath is showing text** - Verify the text content of a specified element. 
++ **Then I can see selector/xpath is showing html** - Verify the HTML content of a specified element.
++ **Then I can see selector/xpath amount number** - Verify how many elements exist.
++ **Then I can see selector/xpath is enabled** - Verify a specified interactable element is enabled or not.
++ **Then I can see selector/xpath is disabled** - Verify a specified interactable element is disabled or not.
++ **Then I can see the input element value is text** - Verify the value of an input element.
++ **Then I can see them sorted by order** - verify a group of elements are sorted with specific order.
++ **Then I see the address is url** - Verify the URL in browser address bar.
++ **Then I can see cookies exist** - Verify if cookies existed in current page. (cookies are names separated with ',')
++ **Then the cookie with value available in current page** - Verify a specific cookie exist and with given value.
++ **Then I received response with HTTP status** - Verify the response status of the XHR request sent from testing context.
++ **Then I received response with data** - Verify the response data for the XHR request sent from testing context. Here it verify is the given data could be parsed from response instead of equal matching.
++ **Then I can see the new window url opened** - Verify a new tab (or window) is opened with specific URL.
++ **Then I verify the property name of selector is value** - Verify a DOM property of the specified element.
++ **Then I verify the active style of selector is value** - Verify the active style item of the specified element, the computed style could be element native style or from CSS file.
++ **Then I am okay** - fake step
+
+<hr>
+
+There could be some new steps not included in the list. Developers will find more custom steps in the [handow-seed](https://github.com/newlifewj/handow-seed) project.
