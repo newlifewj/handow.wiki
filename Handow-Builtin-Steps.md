@@ -11,10 +11,10 @@ All **Given** and **When** statements can invoke these actions.
 + **When I navigate browser to move forward** - Browser forward
 + **When I navigate browser to move backward** - Browser backward
 + **When I click selector/xpath** - Click any element in current view, the element is specified by selector or xpath.
-+ **When I focus on selector/xpath** - Focus on an input or put mouse on an element, the element is specified by selector.
++ **When I focus on selector/xpath** - Focus on an input or put mouse on an element, the element is specified by selector or xpath.
 + **When I move mouse hover on selector/xpath** - Move mouse hover on the specified element.
-+ **When I enter value to selector** - Type into inputs specified by selector
-+ **When I select options of selector** - Dedicated to choose option for a "select" element. The "select" is specified by selector and the options are comma separated.
++ **When I enter value to selector/xpath** - Type into inputs specified by selector or xpath
++ **When I select options of selector/xpath** - Dedicated to choose option for a "select" element. The "select" is specified by selector or xpath and the options are comma separated.
 + **When I click selector and choose the files paths** - Click the upload button and select local files by path to upload.
 + **When I press keyboard key** - Press a key in keyboard with key-code (Refer the [Keyboard Layout](https://github.com/puppeteer/puppeteer/blob/main/src/common/USKeyboardLayout.ts))
 + **When I press keyboard shortcut keys** - Press conbined shortcuts (Refer step source for details)
