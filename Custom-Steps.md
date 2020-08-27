@@ -1,4 +1,4 @@
-Please refer related document for creating custom steps.
+Please refer related documents for creating custom steps.
 
 + [Handow Outline](http://www.handow.org/documents/Handow_Outline)
 + [Custom and Micro Steps](http://www.handow.org/documents/Custom_Micro_Steps)
