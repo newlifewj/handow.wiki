@@ -45,7 +45,7 @@ The **Then** statements can invoke these verifications
 + **Then I can see the input selector/xpath value is text** - Verify the value of an input element.
 + **Then I can see selector/xpath sorted by order** - verify a group of elements are sorted with specific order.
 + **Then I see the address is url** - Verify the URL in browser address bar.
-+ **Then I can see cookies exist** - Verify if cookies existed in current page. (cookies are names separated with ',')
++ **Then I verify the cookies exist** - Verify if cookies existed in current page. (cookie names are separated with ',')
 + **Then the cookie with value available in current page** - Verify a specific cookie exist and with given value.
 + **Then I received response with HTTP status** - Verify the response status of the XHR request sent from testing context.
 + **Then I received response with data** - Verify the response data for the XHR request sent from testing context. Here it verify is the given data could be parsed from response instead of equal matching.
