@@ -38,7 +38,7 @@ The **Then** statements can invoke these verifications
 + **Then I do not see selector/xpath is displayed** - Verify specified element doesn't exist or undisplayed (NOT FOR CONTENT EMPTY)
 + **Then I can see selector/xpath is showing text** - Verify the text content of a specified element. 
 + **Then I verify selector/xpath contains html** - Verify the element contains given HTML snippet, no matter it is visible or not.
-+ **Tehn I can see number items of selector/xpath** - Verify given number items of specified elements exist in current page.
++ **Then I can see number items of selector/xpath** - Verify given number items of specified elements exist in current page.
 + **Then I can see selector/xpath is enabled** - Verify a specified interactable element is enabled or not.
 + **Then I can see selector/xpath is disabled** - Verify a specified interactable element is disabled or not.
 + **Then I can see the input element value is text** - Verify the value of an input element.
