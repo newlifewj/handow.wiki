@@ -41,8 +41,8 @@ The **Then** statements can invoke these verifications
 + **Then I can see number items of selector/xpath** - Verify given number items of specified elements exist in current page.
 + **Then I can see selector/xpath is enabled** - Verify a specified interactable element is enabled or not.
 + **Then I can see selector/xpath is disabled** - Verify a specified interactable element is disabled or not.
-+ **Then I can see the input element value is text** - Verify the value of an input element.
-+ **Then I can see them sorted by order** - verify a group of elements are sorted with specific order.
++ **Then I can see the input selector/xpath value is text** - Verify the value of an input element.
++ **Then I can see selector/xpath sorted by order** - verify a group of elements are sorted with specific order.
 + **Then I see the address is url** - Verify the URL in browser address bar.
 + **Then I can see cookies exist** - Verify if cookies existed in current page. (cookies are names separated with ',')
 + **Then the cookie with value available in current page** - Verify a specific cookie exist and with given value.
