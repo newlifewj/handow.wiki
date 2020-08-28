@@ -34,6 +34,7 @@ All **Given** and **When** statements can invoke these actions.
 
 The **Then** statements can invoke these verifications
 
++ **Then I varify selector/xpath exist** - Verify specified elements exist in current page, no matter visible or not.
 + **Then I can see selector/xpath is displayed** - Verify an element is displayed or not.
 + **Then I do not see selector/xpath is displayed** - Verify specified element doesn't exist or undisplayed (NOT FOR CONTENT EMPTY)
 + **Then I can see selector/xpath is showing text** - Verify the text content of a specified element. 
