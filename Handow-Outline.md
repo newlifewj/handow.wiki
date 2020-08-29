@@ -180,7 +180,7 @@ Then I can see it {selector: "Forbidden_Warning"} is showing content {content: "
 
 #### Switch parameters set
 
-Some parameters should be switched in different running. For example, the URLs are changing if you run the test on your application deplyed to different server. Those parameters should be declared in params file to avoid to maintain the plans or stories. We can define a params file with isomorphic parameters data for each situation, and copy one to the global parameter path manually or by pipeline.
+Some parameters should be switched in different running. For example, the URLs are changing if you run the test on your application deployed to different servers. Those parameters should be declared in _.params.js_ file to avoid to maintain the plans or stories. We can define a params file with isomorphic parameters data for each situation, and copy one to the global parameter path manually or by pipeline.
 
 Refer [handow-seed](https://github.com/newlifewj/handow-seed) to see the demo project, or you can do this by other ways.
 
