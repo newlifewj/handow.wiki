@@ -1,4 +1,3 @@
-
 Testing would never be too much for any robust software. The issue is we don't afford many in our busy developing sprint. If I had to choose one and only one implementing to my project, the first thinking is an **E2E type UAT**. The reason is simple, **End-To-End** test can cover the whole application and the **User Acceptance Test (UAT)** is usually the customer's requirement.
 
 Handow (together with its extension - SHM Server) is a tool to generate E2E test projects towards web UI or API. It follows the BDD testing convention with some sugar features to make things easy.
@@ -178,6 +177,12 @@ Then I can see it {selector: "Forbidden_Warning"} is showing content {content: "
     Forbidden_Message: "Only admin can access the price"
 }]
 ```
+
+#### Switch parameters set
+
+Some parameters should be switched in different running. For example, the URLs are changing if you run the test on your application deplyed to different server. Those parameters should be declared in params file to avoid to maintain the plans or stories. We can define a params file with isomorphic parameters data for each situation, and copy one to the global parameter path manually or by pipeline.
+
+Refer [handow-seed](https://github.com/newlifewj/handow-seed) to see the demo project, or you can do this by other ways.
 
 ### Plan
 
