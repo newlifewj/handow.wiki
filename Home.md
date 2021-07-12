@@ -1,7 +1,7 @@
 + [Outline](https://github.com/newlifewj/handow/wiki/Handow-Outline)
 + [Develop Handow Module Package](https://github.com/newlifewj/handow/wiki/Develop-Handow-Module-Pacakge)
 + [Handow APIs And Commands](https://github.com/newlifewj/handow/wiki/Handow-APIs-And-Commands)
-+ [Handow Builtin Steps](https://github.com/newlifewj/handow/wiki/Handow-Builtin-Steps)
++ [Handow Steps Library](https://github.com/newlifewj/handow/wiki/Handow-Steps-Library)
 + [Custom Steps](https://github.com/newlifewj/handow-seed/wiki/Custom-Steps)
 + [Selector Specification](https://github.com/newlifewj/handow/wiki/Selector-Specification)
 + [Step Specification](https://github.com/newlifewj/handow/wiki/Step-Specification)
