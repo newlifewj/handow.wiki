@@ -1,7 +1,6 @@
-
-©2020 Handow
-
-Documentation and Lab website <http://www.handow.org/>
+<div align="center">
+©2021 Handow
 
 Supported by Handow team <support@handow.org>
+</div>
 

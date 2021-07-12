@@ -89,6 +89,6 @@ Then("I verify the input {selector} with value {text}", async (selector, text) =
 });
 ```
 
-## 3-party step libraries
+## 3rd-party step libraries
 
 (No available now)
