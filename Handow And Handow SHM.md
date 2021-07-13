@@ -1,30 +1,30 @@
-**Handow** is a library or API engine for creating E2E test projects (e.g. an UAT) for web applications, it is an open source software with MIT licence. Please refer the [README](https://github.com/newlifewj/handow) of this project.
+Handow is a Node.js module package imported in main test applications as a test engine. The main test application can call handow APIs or run the test engine by CLI. [Handow APIs and CLI](https://github.com/newlifewj/handow/wiki/Handow-APIs-And-Commands) However, the handow users really needn't create the main test project in most situation. Handow has built a full featured test server for common E2E test applications.
 
-**Handow-SHM** is the test server on **Handow** engine. Users can install **Handow-SHM**, configure it, add test suites and run it on their own web applications. Usually users run **Handow** in the server rather than with CLI. Refer the [Handow Documents](http://www.handow.org/documents/Documents_Index) for more information about the **Handow** CLI and APIs.
+[handow-shm](https://www.npmjs.com/package/handow-shm)
 
-There is a [handow-seed project](https://github.com/newlifewj/handow-seed) on GitHub, which is a full featured **Handow-SHM** implementation with samples.
+[Demo](http://demo.shm.handow.org/reports)
 
-### Getting started with clone the seed project
+## SHM - Super Handow Management
 
-Before install the seed project, make sure [Node.js](https://nodejs.org/en/download/) is installed.
+Handow-SHM is an E2E test server with management UI, could be deployed in local machine as developing tool or in cloud for test automation.
 
-```bash
-# clone handow-seed from Github
-$ git clone https://github.com/newlifewj/handow-seed.git
++ Runner dashboard to run test manually and monitor testing flow
++ Built-in Editor to edit and browse test resources
++ Step library browsing
++ Paramers browsing
++ Explorers for test resources, reports and archives
++ System setting and user management
++ Scheduler and trigger for test automation and pipeline integration
++ Powerful reports and archives renderer
 
-# install dependencies under the root path
-$ npm install
-```
+[Test Report And Archives](https://github.com/newlifewj/handow-seed/wiki/Test-Report-And-Archives)
 
-The **Handow** and **Handow-SHM** packages are installed within the E2E test project. Users can explore the sample resources, view the demo reports and run the demo test plans to see how is going.
+[SHM Setting](https://github.com/newlifewj/handow-seed/wiki/SHM-Setting)
 
-```bash
-# start the SHM server in public/development mode
-$ npm start
-```
+[Deployment And Auto Run](https://github.com/newlifewj/handow-seed/wiki/Deployment-And-Auto-Run)
 
-> A [SHM Live Demo](http://demo.shm.handow.org/reports), users can access it with limited permissions.
+## Integrate the test engine with SHM
 
-### SHM Handbook
+You needn't do anything to integrate the test engine with Handow-SHM. The **handow-shm** is also a Node.js module package. Test developers just need copy a seed project, rename it, and done. That's the complete **TEST-AUTOMATION** way!
 
-Please refer <http://www.handow.org/documents/HandbookSHM>
+[Handow seed project](https://github.com/newlifewj/handow-seed#create-e2e-test-project-with-handow-seed)

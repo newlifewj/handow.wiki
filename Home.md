@@ -6,3 +6,4 @@
 + [Selector Specification](https://github.com/newlifewj/handow/wiki/Selector-Specification)
 + [Step Specification](https://github.com/newlifewj/handow/wiki/Step-Specification)
 + [Handow and Handow SHM](https://github.com/newlifewj/handow/wiki/Handow-and-Handow-SHM)
++ [Handow Configuration](https://github.com/newlifewj/handow/wiki/Configurations)
