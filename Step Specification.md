@@ -1,9 +1,9 @@
-Handow provides built-in steps to help users scaffold stories for common test requirements. As for the special requirements beyond the coverage, users have to add custom steps. The custome step functions should be added to _\[project-root\]/steps/actSteps.step.js_ and _\[project-root\]/steps/factSteps.step.js_ for actions and verification respectively. Custom steps **MUST** obey the Handow step template, otherwise Handow engine cannot compile and execute them.
+Handow provides built-in steps to help users scaffold stories for common test operations. As for the special requirements beyond the coverage, users have to add custom steps. The custome step functions should be added to _\[project-root\]/steps/actSteps.step.js_ and _\[project-root\]/steps/factSteps.step.js_ for actions and verification respectively. Custom steps **MUST** obey the Handow step template, otherwise Handow test engine cannot compile and apply them.
 
 
 ## Action steps - actSteps.step.js
 
-The _"/project/steps/actSteps.step.js"_ file exists already when you create you test project by clone **handow-seed**. Developers need add this file manually when they scaffold project manually, it is recommended to design the project path tree by following **handow-seed** project.
+The _"/project/steps/actSteps.step.js"_ file exists already when you create you test project by clone **handow-seed**. Developers need add this file manually when they scaffold project manually.
 
 ```js
 "use strict";
@@ -16,11 +16,11 @@ const fs = require('fs');
 // ToDo - Add custom action steps ...
 ```
 
-The empty _actSteps.step.js_ file is simple, just 5 variables are required to be declared. These variable will be instantiate in run time by Handow **stepRunner**. So the step functions inside can access them in code.
+The empty _actSteps.step.js_ file is simple, just 5 variables are required to be declared. These variable will be instantiate in run time by Handow **stepRunner**. Tthe step functions can access them in code.
 
-+ **Given** and **When** - The Gherkin syntax keywords used to specify the step type. They are exactly same in step definition. That means any **Given** step could be invoked by **When** statements, and vice versa. So we just need define **When** (or **Given**) steps.
-+ **browser** - The _browserContext_ object currently [Playwright Browser Context](https://playwright.dev/docs/api/class-browsercontext/). It could be get form current page obvject by _page.context()_.
-+ **page** - The _page_ object currently [Playwright Page](https://playwright.dev/docs/api/class-page).
++ **Given** and **When** - The Gherkin syntax keywords used to specify the step type. They are exactly same in step definition, that means any **Given** step could be invoked by **When** statements, and vice versa. So we just need define **When** (or **Given**) steps.
++ **browser** - The _browserContext_ object currently ([Playwright Browser Context](https://playwright.dev/docs/api/class-browsercontext/)). It could be get form current page obvject by _page.context()_.
++ **page** - The _page_ object currently ([Playwright Page](https://playwright.dev/docs/api/class-page)).
 + **config** - The computed Handow config object currently.
 
 ### An action step example
@@ -45,13 +45,13 @@ When("I type text {value} to box {selector}", async (value, selector) => {
 ```
 ### Action step specification
 
-From that example, we can see an action step is composed by these factors:
+We can see an action step is composed by these factors:
 
-+ The **When** or **Given** keyword to define action
-+ The step label including arguments, e.g. "I type text {value} to box {selector}".
++ The **When** or **Given** keyword to define an action.
++ The step label including arguments, e.g., "I type text {value} to box {selector}".
 + The step function and arguments, the argument names and order must match them in the label.
-+ The function body, it is the major part of the step to perform expected operations. You can lean how to access Playwright APIs by reading its documents, or just simulate the built-in steps in Handow.
-+ The exceptions form an action step will make it failed (broken), and the error message will show in report
++ The function body, it is the major part of the step to perform expected operations. You can learn how to access Playwright APIs by reading its documents, or just simulate the built-in steps in Handow.
++ The exceptions form an action step will make it failed (broken), and the error message will display in report
 
 ### How Handow process custom steps
 
@@ -59,7 +59,7 @@ Handow compile built-in and custom steps together into _stepBundles/actsBundle,j
 
 ## Verification steps - factSteps.step.js
 
-The _"/project/steps/factSteps.step.js"_ file exists already when you create you test project by clone **handow-seed**. Developers need add this file manually when they scaffold project manually, it is recommended to design the project path tree by following **handow-seed** project.
+The _"/project/steps/factSteps.step.js"_ file exists already when you create you test project by clone **handow-seed**. Developers need add this file manually when they scaffold project manually.
 
 ```js
 "use strict";

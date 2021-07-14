@@ -25,7 +25,7 @@ The _\_handow.js_ is the APIs factory.
 
 + **buildStep(_string_ stepsPath)** - build all _.step.js_ files and integrate all step function to the bundle files.
 + **parseStories(_string_ storiesPath)** - parse one specific story or all stories in specific folder, the .json story objects are generated in same path.
-+ **buildTree(_object_ plan)** - Buld a plan to a graphic tree, the _\[plan\].tree.json_ file is generated.
++ **buildTree(_object_ plan)** - Build a plan to a graphic tree, the _\[plan\].tree.json_ file is generated.
 + **runStory(_string_ storyPath)** - Run a story by specify its full path, report is generated.
 + **runPlan(_string_ planPath)** - Run a plan by specify its full path, report is generated.
 + **stop()** - Force quit handow running, no report generated.
@@ -36,7 +36,7 @@ For example:
 const handow = require('handow');
 const fooPlan = `${__dirname}/project/plan/myPlan`;
 
-await handow.runPlan(fooPlan, 4);
+await handow.runPlan(fooPlan);
 ```
 
 
