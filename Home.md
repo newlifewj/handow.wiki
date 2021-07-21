@@ -7,3 +7,5 @@
 + [Step Specification](https://github.com/newlifewj/handow/wiki/Step-Specification)
 + [Handow and Handow SHM](https://github.com/newlifewj/handow/wiki/Handow-and-Handow-SHM)
 + [Handow Configuration](https://github.com/newlifewj/handow/wiki/Configurations)
++ [VSCODE IDE Support](https://github.com/newlifewj/handow-seed/wiki/VSCODE-IDE-Support)
+
